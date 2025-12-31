@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض الفساتين - WHITE DREAM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="img.98.jpg.jpg">
+</head>
+
+<body>
+  <!-- Header -->
+  <div class="black-bar">
+    <div class="header-content">
+      <div class="header-actions">
+        <button class="cart-icon" onclick="toggleCart()">
+          🛒 <span id="cart-count">0</span>
+        </button>
+      </div>
+      
+      <nav class="navigation">
+        <a href="Untitled-1.html" class="nav-link">الرئيسية</a>
+        <a href="#" class="nav-link active">المعرض</a>
+        <a href="#" class="nav-link" onclick="showAppointmentModal()">حجز موعد</a>
+      </nav>
+      
+      <div class="logo-section">
+        <div class="brand-logo">
+          <h1 class="logo-text">WHITE DREAM</h1>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="nav-section">
+    <a href="Untitled-1.html" class="nav-btn">← العودة للرئيسية</a>
+    <h2 class="page-title">معرض الفساتين الكامل</h2>
+  </div>
+
+  <!-- Product Introduction Section -->
+  <div class="product-intro-section">
+    <div class="intro-container">
+      <div class="intro-content">
+        <h2 class="intro-title">✨ WHITE DREAM ✨</h2>
+        <h3 class="intro-subtitle">مجموعة حصرية من فساتين الزفاف والسهرة</h3>
+        
+        <div class="intro-description">
+          <p class="main-text">
+            في WHITE DREAM، نحن نؤمن بأن كل امرأة تستحق أن تشعر بالجمال والثقة في مناسباتها الخاصة. 
+            مجموعتنا المختارة بعناية تجمع بين الأناقة الكلاسيكية والتصاميم العصرية المبتكرة.
+          </p>
+          
+          <div class="highlight-box">
+            <div class="highlight-item">
+              <strong>أكثر من 50 تصميم مختلف</strong>
+              <span>لتناسب جميع الأذواق والمناسبات</span>
+            </div>
+            <div class="highlight-item">
+              <strong>خدمة تفصيل احترافية</strong>
+              <span>مقاسات مثالية وجودة عالية</span>
+            </div>
+            <div class="highlight-item">
+              <strong>أسعار تنافسية</strong>
+              <span>من $550 إلى $1200 مع إمكانية التقسيط</span>
+            </div>
+          </div>
+          
+          <div class="action-section">
+            <button class="explore-btn" onclick="document.querySelector('.gallery-section').scrollIntoView({behavior: 'smooth'})">
+              استكشف المجموعة
+            </button>
+            <a href="https://wa.me/905522384605?text=السلام%20عليكم%20👋%0A%0Aأريد%20الاستفسار%20عن%20فساتين%20WHITE%20DREAM" target="_blank" class="contact-btn">
+              تواصل معنا
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="intro-image-right">
+        <img src="img.00001.webp" alt="تصاميم WHITE DREAM المميزة" class="featured-image">
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Section -->
+  <div class="gallery-section">
+    <div class="gallery-container">
+      
+      <!-- Row 1 -->
+      <div class="gallery-row">
+        <div class="gallery-item">
+          <img src="img.001.jpg" alt="فستان زفاف 1" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الأحلام الأبيض</h3>
+            <p>فستان زفاف كلاسيكي بتصميم راقي مع تطريز يدوي فاخر. مصنوع من الساتان الناعم مع تفاصيل من اللؤلؤ والكريستال. يناسب العرائس اللواتي يحبن الأناقة التقليدية مع لمسة عصرية.</p>
+            <div class="price-tag">$1000</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الأحلام الأبيض', 650, 'img.001.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الأحلام الأبيض')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.002.jpg" alt="فستان زفاف 2" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الأميرة الأنيق</h3>
+            <p>فستان زفاف ملكي بتصميم أميرة مع تنورة منفوشة واسعة. يتميز بكورسيه مطرز بخيوط حريرية وأحجار كريمة صغيرة. مثالي للحفلات الراقية والمناسبات الخاصة حيث تريدين أن تكوني نجمة الليلة.</p>
+            <div class="price-tag">$850</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الأميرة الأنيق', 850, 'img.002.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الأميرة الأنيق')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.003.jpg" alt="فستان زفاف 3" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان السهرة الملكي</h3>
+            <p>فستان سهرة عصري بقصة مستقيمة أنيقة مع لمسات من التطريز الراقي. يتميز بنسيج حريري فاخر وتفاصيل معدنية لامعة. تصميم مثالي للمرأة العصرية التي تقدر البساطة والفخامة في آن واحد.</p>
+            <div class="price-tag">$750</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان السهرة الملكي', 750, 'img.003.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان السهرة الملكي')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="gallery-row">
+        <div class="gallery-item">
+          <img src="img.006.jpg" alt="فستان زفاف 4" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الورود الناعم</h3>
+            <p>فستان رومانسي بتصميم ناعم مع تطريز وردي ثلاثي الأبعاد رقيق. يتميز بقصة أميرة مع تنورة واسعة وكورسيه مطرز بالورود الصغيرة. مثالي للعرائس الرومانسيات اللواتي يحلمن بإطلالة حالمة وناعمة.</p>
+            <div class="price-tag">$550</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الورود الناعم', 550, 'img.006.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الورود الناعم')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.005.jpg" alt="فستان زفاف 5" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان النجوم اللامع</h3>
+            <p>فستان سهرة ساحر مع تطريز نجوم لامعة بالخيوط المعدنية. يتميز بقصة حورية البحر التي تبرز الأنوثة مع ذيل طويل أنيق. تصميم مثالي للمناسبات المسائية الراقية والحفلات الرسمية.</p>
+            <div class="price-tag">$780</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان النجوم اللامع', 780, 'img.005.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان النجوم اللامع')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.004.jpg" alt="فستان زفاف 6" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الياقوت الأنيق</h3>
+            <p>فستان جريء ومميز بتصميم محكم مع تطريز فاخر وتفاصيل معدنية لامعة. يتميز بقصة محكمة تبرز الجسم مع لمسات من الأحجار الكريمة. مثالي للمرأة الواثقة التي تريد إطلالة لافتة ومميزة في المناسبات الخاصة.</p>
+            <div class="price-tag">$920</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الياقوت الأنيق', 920, 'img.004.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الياقوت الأنيق')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="gallery-row">
+        <div class="gallery-item">
+          <img src="img.1100.jpg" alt="فستان زفاف 7" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الدانتيل حورية البحر</h3>
+            <p>فستان زفاف كلاسيكي راقي بقصة حورية البحر من الدانتيل الفرنسي الأصيل مع تفاصيل رقيقة ومعقدة. يتميز بأكمام طويلة شفافة وياقة عالية أنيقة. تصميم خالد يناسب العرائس اللواتي يقدرن الأناقة التقليدية والرقي الكلاسيكي.</p>
+            <div class="price-tag">$720</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الدانتيل حورية البحر', 720, 'img.1100.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الدانتيل حورية البحر')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.800.jpg" alt="فستان زفاف 8" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الحرير حورية البحر</h3>
+            <p>فستان سهرة فاخر من الحرير الطبيعي بقصة حورية البحر مع تطريز معدني راقي. يتميز بقصة أنيقة تبرز الخصر مع تفاصيل لامعة جميلة. مثالي للمناسبات الرسمية والحفلات الليلية الراقية حيث الفخامة هي المطلوبة.</p>
+            <div class="price-tag">$860</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الحرير حورية البحر', 860, 'img.800.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الحرير حورية البحر')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.900.jpg" alt="فستان زفاف 9" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان التول حورية البحر</h3>
+            <p>فستان حالم من طبقات التول الناعم بقصة حورية البحر مع تطريز زهور صغيرة رقيقة. يتميز بتنورة واسعة متدرجة الطبقات وكورسيه مطرز بخرز لؤلؤي. تصميم رومانسي يحقق حلم كل عروس تريد إطلالة أميرة من حكايات الخيال.</p>
+            <div class="price-tag">$590</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان التول حورية البحر', 590, 'img.800.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان التول حورية البحر')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="gallery-row">
+        <div class="gallery-item">
+          <img src="img.0080.jpg" alt="فستان زفاف 10" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الأحلام الباروكي</h3>
+            <p>فستان زفاف فخم بتصميم باروكي كلاسيكي مع تطريز ذهبي معقد وأحجار كريمة أصلية. يتميز بتفاصيل ملكية فاخرة وقصة تاريخية مستوحاة من القصور الأوروبية. قطعة فنية للعروس التي تريد إطلالة ملكية لا تُنسى.</p>
+            <div class="price-tag">$1,200</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الأحلام الباروكي', 1200, 'img.999.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الأحلام الباروكي')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.0112.jpg" alt="فستان زفاف 11" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الشيفون الناعم</h3>
+            <p>فستان رقيق وخفيف من الشيفون المتدرج مع تفاصيل من الدانتيل الفرنسي. يتميز بسهولة الحركة والراحة مع إطلالة أنيقة ومريحة. مثالي للحفلات الصيفية والمناسبات النهارية حيث تريدين أناقة بسيطة ومريحة.</p>
+            <div class="price-tag">$680</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الشيفون الناعم', 680, 'img.888.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الشيفون الناعم')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.0003.jpg" alt="فستان زفاف 12" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان اللؤلؤ المرصع</h3>
+            <p>فستان زفاف استثنائي مرصع بآلاف حبات اللؤلؤ الطبيعي والكريستال السواروفسكي. تحفة فنية تتطلب أكثر من 200 ساعة عمل يدوي. للعروس التي تريد قطعة فريدة وحصرية تليق بيوم العمر الذي لا يُنسى.</p>
+            <div class="price-tag">$1,500</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان اللؤلؤ المرصع', 1500, 'img.777.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان اللؤلؤ المرصع')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 5 -->
+      <div class="gallery-row">
+        <div class="gallery-item">
+          <img src="img.0113.jpg" alt="فستان زفاف 13" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الورود المطرزة</h3>
+            <p>فستان سهرة أنيق مطرز بورود ثلاثية الأبعاد وخيوط حريرية لامعة. يتميز بتفاصيل معقدة ومذهلة مع تطريز يدوي فاخر. مثالي للمناسبات الخاصة والاحتفالات الفاخرة.</p>
+            <div class="price-tag">$950</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الورود المطرزة', 950, 'img.0113.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الورود المطرزة')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.0014.webp" alt="فستان زفاف 14" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان الدانتيل الملكي</h3>
+            <p>فستان زفاف ملكي من أجود أنواع الدانتيل الفرنسي المستورد مع تطريز يدوي معقد. يتميز بتفاصيل كلاسيكية خالدة وقصة تبرز الأنوثة والرقي. تصميم يناسب العروس التي تقدر الفن الحقيقي والحرفية الفاخرة.</p>
+            <div class="price-tag">$1,100</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان الدانتيل الملكي', 1100, 'img.111.webp')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان الدانتيل الملكي')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="img.0015.webp" alt="فستان زفاف 15" class="gallery-image">
+          <div class="gallery-info">
+            <h3>فستان النجوم اللامعة</h3>
+            <p>فستان سهرة ساحر مرصع بأكثر من 5000 حبة كريستال سواروفسكي أصلي يلمع مثل النجوم. تصميم يخطف الأنفاس مع تأثيرات ضوئية مذهلة. للمرأة التي تريد أن تكون نجمة المناسبة وتتألق بلا منازع.</p>
+            <div class="price-tag">$1,350</div>
+            <div class="action-buttons">
+              <button class="add-to-cart-btn" onclick="addToCart('فستان النجوم اللامعة', 1350, 'img.77.jpg.jpg')">
+                🛒 إضافة للعربة
+              </button>
+              <button class="book-appointment-btn" onclick="bookAppointment('فستان النجوم اللامعة')">
+                📅 حجز موعد
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Size Chart Section -->
+  <div class="size-chart-section">
+    <div class="size-chart-container">
+      <h2 class="size-chart-title">جدول المقاسات</h2>
+      
+      <table class="simple-size-table">
+        <thead>
+          <tr>
+            <th>المقاس</th>
+            <th>36</th>
+            <th>38</th>
+            <th>40</th>
+            <th>42</th>
+            <th>44</th>
+            <th>46</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="measurement">الصدر</td>
+            <td>84</td>
+            <td>88</td>
+            <td>92</td>
+            <td>96</td>
+            <td>100</td>
+            <td>104</td>
+          </tr>
+          <tr>
+            <td class="measurement">الخصر</td>
+            <td>64</td>
+            <td>68</td>
+            <td>72</td>
+            <td>76</td>
+            <td>80</td>
+            <td>84</td>
+          </tr>
+          <tr>
+            <td class="measurement">الوركين</td>
+            <td>90</td>
+            <td>94</td>
+            <td>98</td>
+            <td>102</td>
+            <td>106</td>
+            <td>110</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+    <div id="caption"></div>
+  </div>
+
+  <!-- Shopping Cart -->
+  <div id="shopping-cart" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>عربة التسوق</h3>
+      <button class="close-cart" onclick="toggleCart()">×</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <p class="empty-cart">العربة فارغة</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <strong>المجموع: $<span id="cart-total">0</span></strong>
+      </div>
+      <button class="checkout-btn" onclick="proceedToCheckout()">
+        💳 إتمام الطلب
+      </button>
+    </div>
+  </div>
+
+  <!-- Appointment Booking Modal -->
+  <div id="appointment-modal" class="modal">
+    <div class="modal-content-form">
+      <span class="close" onclick="closeAppointmentModal()">&times;</span>
+      <h2>حجز موعد للقياس والتجربة</h2>
+      <form id="appointment-form">
+        <div class="form-group">
+          <label>الاسم الكامل:</label>
+          <input type="text" id="customer-name" required>
+        </div>
+        <div class="form-group">
+          <label>رقم الهاتف:</label>
+          <input type="tel" id="customer-phone" required>
+        </div>
+        <div class="form-group">
+          <label>التاريخ المفضل:</label>
+          <input type="date" id="appointment-date" required>
+        </div>
+        <div class="form-group">
+          <label>الوقت المفضل:</label>
+          <select id="appointment-time" required>
+            <option value="">اختر الوقت</option>
+            <option value="10:00">10:00 صباحاً</option>
+            <option value="11:00">11:00 صباحاً</option>
+            <option value="12:00">12:00 ظهراً</option>
+            <option value="14:00">2:00 بعد الظهر</option>
+            <option value="15:00">3:00 بعد الظهر</option>
+            <option value="16:00">4:00 بعد الظهر</option>
+            <option value="17:00">5:00 مساءً</option>
+            <option value="18:00">6:00 مساءً</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>الفستان المطلوب (اختياري):</label>
+          <input type="text" id="selected-dress" readonly>
+        </div>
+        <div class="form-group">
+          <label>ملاحظات إضافية:</label>
+          <textarea id="appointment-notes" rows="3"></textarea>
+        </div>
+        <div class="form-buttons">
+          <button type="submit" class="confirm-btn">تأكيد الحجز</button>
+          <button type="button" class="cancel-btn" onclick="closeAppointmentModal()">إلغاء</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer with Social Media -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3 class="footer-title">WHITE DREAM</h3>
+        <p class="footer-text">للأزياء الراقية والفساتين الفاخرة</p>
+      </div>
+      
+      <div class="footer-section">
+        <h4 class="footer-subtitle">تواصل معنا</h4>
+        <div class="social-links">
+          <a href="https://wa.me/905522384605" target="_blank" class="social-link whatsapp">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.506"/>
+            </svg>
+            <span>واتساب</span>
+          </a>
+          
+          <a href="https://www.facebook.com/share/17eEBxMmcs/" target="_blank" class="social-link facebook">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <span>فيسبوك</span>
+          </a>
+          
+          <a href="https://www.instagram.com/white_dream_gelinlik?igsh=YzljYTk1ODg3Zg==" target="_blank" class="social-link instagram">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span>انستغرام</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 WHITE DREAM. جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/905522384605?text=السلام%20عليكم%20👋%0A%0Aأهلاً%20بكم%20في%20WHITE%20DREAM%20✨%0A%0Aيمكنكم%20الاستفسار%20عن:%0A🔹%20فساتين%20الزفاف%20والسهرة%0A🔹%20الأسعار%20والعروض%0A🔹%20حجز%20مواعيد%20للتجربة%0A🔹%20خدمات%20التفصيل%0A%0Aنحن%20في%20خدمتكم%20💖" target="_blank" class="whatsapp-float">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.506"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
